@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Minha Coleção DBZ</title>
+    <!-- Conectando o CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🐉 Minha Coleção Dragon Ball 🐉</h1>
+
+    <!-- PLACAR -->
+    <div id="placar">
+        <strong>Total:</strong> <span id="total">0</span> | 
+        <strong>Favoritos:</strong> <span id="fav">0</span> | 
+        <strong>Para Troca:</strong> <span id="troca">0</span>
+    </div>
+
+    
+    <div class="formulario">
+        <input type="text" id="nome" placeholder="Nome do Personagem">
+        <input type="text" id="imagem" placeholder="Link da Imagem">
+        <select id="raridade">
+            <option value="comum">Comum</option>
+            <option value="raro">Raro</option>
+            <option value="epica">Épica</option>
+            <option value="mistica">Mística</option>
+        </select>
+        <label>
+            <input type="checkbox" id="repetida"> É repetida?
+        </label>
+        <br>
+        <button onclick="adicionarItem()">ADICIONAR NA COLEÇÃO</button>
+    </div>
+
+    <hr>
+
+    <!-- ÁREA DOS CARDS -->
+    <div id="areaCards"></div>
+
+    <!-- Conectando o Javascript -->
+    <script src="script.js"></script>
+</body>
+</html>
